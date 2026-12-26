@@ -1,6 +1,6 @@
 {
 	"updateType" : "major",
-	"version" : "VCMI 1.7.5",
+	"version" : "VCMI 1.8.0",
 	"downloadLinks" : 
 	{
 		"macos"   : "https://vcmi.eu/download/",
@@ -10,7 +10,7 @@
 		"ios"     : "https://vcmi.eu/download/",
 		"other"   : "https://vcmi.eu/download/"
 	},
-	"changeLog" : "VCMI 1.7.5 was released with fixes for numerous crashes in previous release",
+	"changeLog" : "VCMI 1.8.0 - a major update with numerous new features: enemy turn replay, performance improvements, lua scripting, AI improvements, and many more.",
 	"history" : 
 	[
 		"VCMI 1.0.0.cedc9a92ede66b3f9fff079022ea287a012330a5",
@@ -59,6 +59,7 @@
 		"VCMI 1.7.2",
 		"VCMI 1.7.3",
 		"VCMI 1.7.4",
-		"VCMI 1.7.5"
+		"VCMI 1.7.5",
+		"VCMI 1.8.0"
 	]
 }
