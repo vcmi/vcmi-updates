@@ -1,19 +1,19 @@
 {
   "version": "1.8.1",
-  "commit": "5fdf1ec",
-  "buildDate": "2026-12-28 20:49:31",
-  "changeLog": "• 2026-12-28 - [#8574](https://github.com/vcmi/vcmi/pull/8574) [1.8.1] Fix extremely low map performance when zoomed out on Android\n\n• 2026-12-28 - [#8548](https://github.com/vcmi/vcmi/pull/8548) [1.8.1] Fix drag and drop of objects in map editor on Android with Qt 6\n\n• 2026-12-28 - [#8568](https://github.com/vcmi/vcmi/pull/8568) [1.8.1] Fixes for automatically reported crashes on mobile platforms\n\n• 2026-12-28 - [#8566](https://github.com/vcmi/vcmi/pull/8566) [1.8.1] Bump version on beta branch\n\n• 2026-12-27 - [#8544](https://github.com/vcmi/vcmi/pull/8544) [1.8.1] Fix remaining 1.7.5->beta regressions\n\n• 2026-12-26 - [#8542](https://github.com/vcmi/vcmi/pull/8542) [1.8.1] Fix remaining known crashes from before 1.8 release\n\n• 2026-12-26 - [#8546](https://github.com/vcmi/vcmi/pull/8546) [android] update docs & dockerfile\n\n• 2026-12-25 - [#8545](https://github.com/vcmi/vcmi/pull/8545) Revert \"[launcher] embed About tab in a scroll view\"",
+  "commit": "743f3d8",
+  "buildDate": "2026-12-30 03:20:00",
+  "changeLog": "No merged PRs found for `beta`.",
   "download": {
-    "windows-x64": "https://download.vcmi.eu/branch/beta/windows-x64/VCMI-branch-beta-5fdf1ec.exe",
-    "windows-x86": "https://download.vcmi.eu/branch/beta/windows-x86/VCMI-branch-beta-5fdf1ec.exe",
-    "windows-arm64": "https://download.vcmi.eu/branch/beta/windows-arm64/VCMI-branch-beta-5fdf1ec.exe",
-    "macos-intel": "https://download.vcmi.eu/branch/beta/macos-intel/VCMI-branch-beta-5fdf1ec.dmg",
-    "macos-arm": "https://download.vcmi.eu/branch/beta/macos-arm/VCMI-branch-beta-5fdf1ec.dmg",
-    "android-armeabi-v7a": "https://download.vcmi.eu/branch/beta/android-armeabi-v7a/VCMI-branch-beta-5fdf1ec.apk",
-    "android-arm64-v8a": "https://download.vcmi.eu/branch/beta/android-arm64-v8a/VCMI-branch-beta-5fdf1ec.apk",
-    "android-x86_64": "https://download.vcmi.eu/branch/beta/android-x64/VCMI-branch-beta-5fdf1ec.apk",
-    "linux-x86_64": "https://download.vcmi.eu/branch/beta/linux-x86_64/VCMI-branch-beta-5fdf1ec.AppImage",
-    "linux-arm64": "https://download.vcmi.eu/branch/beta/linux-arm64/VCMI-branch-beta-5fdf1ec.AppImage",
-    "ios-ios": "https://download.vcmi.eu/branch/beta/ios/VCMI-branch-beta-5fdf1ec.ipa"
+    "windows-x64": "https://download.vcmi.eu/branch/beta/windows-x64/VCMI-branch-beta-743f3d8.exe",
+    "windows-x86": "https://download.vcmi.eu/branch/beta/windows-x86/VCMI-branch-beta-743f3d8.exe",
+    "windows-arm64": "https://download.vcmi.eu/branch/beta/windows-arm64/VCMI-branch-beta-743f3d8.exe",
+    "macos-intel": "https://download.vcmi.eu/branch/beta/macos-intel/VCMI-branch-beta-743f3d8.dmg",
+    "macos-arm": "https://download.vcmi.eu/branch/beta/macos-arm/VCMI-branch-beta-748e0e9.dmg",
+    "android-armeabi-v7a": "https://download.vcmi.eu/branch/beta/android-armeabi-v7a/VCMI-branch-beta-743f3d8.apk",
+    "android-arm64-v8a": "https://download.vcmi.eu/branch/beta/android-arm64-v8a/VCMI-branch-beta-743f3d8.apk",
+    "android-x86_64": "https://download.vcmi.eu/branch/beta/android-x64/VCMI-branch-beta-748e0e9.apk",
+    "linux-x86_64": "https://download.vcmi.eu/branch/beta/linux-x86_64/VCMI-branch-beta-743f3d8.AppImage",
+    "linux-arm64": "https://download.vcmi.eu/branch/beta/linux-arm64/VCMI-branch-beta-748e0e9.AppImage",
+    "ios-ios": "https://download.vcmi.eu/branch/beta/ios/VCMI-branch-beta-748e0e9.ipa"
   }
 }
