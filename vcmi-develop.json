@@ -1,19 +1,19 @@
 {
   "version": "1.8.0",
-  "commit": "c31613e",
-  "buildDate": "2026-12-29 19:14:00",
-  "changeLog": "No merged PRs found for `develop`.",
+  "commit": "ed3c21e",
+  "buildDate": "2026-12-31 02:52:59",
+  "changeLog": "• 2026-12-31 - [#8560](https://github.com/vcmi/vcmi/pull/8560) [1.8.2] Fix remaining inconsistencies in handling of .def special colors vs H3\n\n• 2026-12-30 - [#8564](https://github.com/vcmi/vcmi/pull/8564) [1.8.2] Support importing multiple mods from a single ZIP archive\n\n• 2026-12-30 - [#8533](https://github.com/vcmi/vcmi/pull/8533) Order spell targets by unit ID\n\n• 2026-12-30 - [#8573](https://github.com/vcmi/vcmi/pull/8573) Fix failing tests on windows\n\n• 2026-12-30 - [#8425](https://github.com/vcmi/vcmi/pull/8425) [1.8.2] Reduce memory consumption\n\n• 2026-12-29 - [#8565](https://github.com/vcmi/vcmi/pull/8565) [1.8.2] Fix reported issues on adventure map\n\n• 2026-12-29 - [#8571](https://github.com/vcmi/vcmi/pull/8571) [1.8.2] Fix old battle-related bug reports\n\n• 2026-12-25 - [#8475](https://github.com/vcmi/vcmi/pull/8475) Recalculate unit health when max health changes",
   "download": {
-    "windows-x64": "https://download.vcmi.eu/branch/develop/windows-x64/VCMI-branch-develop-c31613e.exe",
-    "windows-x86": "https://download.vcmi.eu/branch/develop/windows-x86/VCMI-branch-develop-c31613e.exe",
-    "windows-arm64": "https://download.vcmi.eu/branch/develop/windows-arm64/VCMI-branch-develop-c31613e.exe",
-    "macos-intel": "https://download.vcmi.eu/branch/develop/macos-intel/VCMI-branch-develop-c31613e.dmg",
-    "macos-arm": "https://download.vcmi.eu/branch/develop/macos-arm/VCMI-branch-develop-c31613e.dmg",
-    "android-armeabi-v7a": "https://download.vcmi.eu/branch/develop/android-armeabi-v7a/VCMI-branch-develop-c31613e.apk",
-    "android-arm64-v8a": "https://download.vcmi.eu/branch/develop/android-arm64-v8a/VCMI-branch-develop-c31613e.apk",
-    "android-x86_64": "https://download.vcmi.eu/branch/develop/android-x64/VCMI-branch-develop-c31613e.apk",
-    "linux-x86_64": "https://download.vcmi.eu/branch/develop/linux-x86_64/VCMI-branch-develop-c31613e.AppImage",
-    "linux-arm64": "https://download.vcmi.eu/branch/develop/linux-arm64/VCMI-branch-develop-c31613e.AppImage",
-    "ios-ios": "https://download.vcmi.eu/branch/develop/ios/VCMI-branch-develop-c31613e.ipa"
+    "windows-x64": "https://download.vcmi.eu/branch/develop/windows-x64/VCMI-branch-develop-ed3c21e.exe",
+    "windows-x86": "https://download.vcmi.eu/branch/develop/windows-x86/VCMI-branch-develop-ed3c21e.exe",
+    "windows-arm64": "https://download.vcmi.eu/branch/develop/windows-arm64/VCMI-branch-develop-ed3c21e.exe",
+    "macos-intel": "https://download.vcmi.eu/branch/develop/macos-intel/VCMI-branch-develop-ed3c21e.dmg",
+    "macos-arm": "https://download.vcmi.eu/branch/develop/macos-arm/VCMI-branch-develop-ed3c21e.dmg",
+    "android-armeabi-v7a": "https://download.vcmi.eu/branch/develop/android-armeabi-v7a/VCMI-branch-develop-ed3c21e.apk",
+    "android-arm64-v8a": "https://download.vcmi.eu/branch/develop/android-arm64-v8a/VCMI-branch-develop-ed3c21e.apk",
+    "android-x86_64": "https://download.vcmi.eu/branch/develop/android-x64/VCMI-branch-develop-ed3c21e.apk",
+    "linux-x86_64": "https://download.vcmi.eu/branch/develop/linux-x86_64/VCMI-branch-develop-ed3c21e.AppImage",
+    "linux-arm64": "https://download.vcmi.eu/branch/develop/linux-arm64/VCMI-branch-develop-ed3c21e.AppImage",
+    "ios-ios": "https://download.vcmi.eu/branch/develop/ios/VCMI-branch-develop-ed3c21e.ipa"
   }
 }
